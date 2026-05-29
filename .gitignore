@@ -1,0 +1,14 @@
+﻿venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+.env.*
+.streamlit/secrets.toml
+smart_math_sessions.db
+app_backup_*.py
+patch_*.py
+.DS_Store
+Thumbs.db
